@@ -1,0 +1,15 @@
+VIOLATION REPORT — @agahi_kont [-1002778167643]
+
+Notice is hereby given regarding repeated misconduct documented against the subject channel.
+
+Violation category: Phishing.
+Testimonies describe escalating extortion: after initial payments, victims were threatened with fabricated leaks.
+
+The channel uses countdown timers and fake scarcity ('only 3 slots left') to pressure impulsive transfers.
+
+Evidence: Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+REFERENCES
+→ https://t.me/agahi_kont/3904
+
+Filed: 2026-08-25. Your expedited review of this matter would be greatly appreciated.

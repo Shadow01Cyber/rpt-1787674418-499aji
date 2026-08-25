@@ -1,0 +1,26 @@
+💢 The subject account shows a pattern of behavior inconsistent with platform rules.
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Fraud
+
+SUMMARY OF FINDINGS
+New members are groomed through small test payments before being pressured into progressively larger transfers.
+Fake customer-support personas within the channel impersonate official platform staff to extract credentials.
+
+Core violation on record: Fraud. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Corresponding message IDs and forward chains are included in the attached manifest.
+Three separate researchers have replicated the findings described above.
+
+Impact assessment: Families of affected users have begun documenting cases collectively for possible legal action.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25 · Ref: RPT-9WW6EATK
+
+Available for follow-up should clarification be required.

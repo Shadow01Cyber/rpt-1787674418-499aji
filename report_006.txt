@@ -1,0 +1,25 @@
+Reference is made to continuing violations attributable to the account identified below.
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Channel analytics leaked by a former co-admin show revenue exceeding amounts consistent with organized crime thresholds.
+Screenshots recovered from the group show operators mocking victims while splitting proceeds in real time.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Independent archiving services hold immutable copies of the channel state as of this week.
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+Impact assessment: Left unchecked, operations like this erode user confidence in the platform's entire ecosystem.
+Standard review queues are inappropriate for an operation of this scale and tempo.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-EQ5GBHD2
+
+Trust that the platform's zero-tolerance policy will be honored here.

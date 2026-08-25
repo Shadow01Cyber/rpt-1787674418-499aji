@@ -1,0 +1,28 @@
+heads up — @agahi_kont feels like a textbook fraud channel, down to the fake reviews.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Linked infrastructure resolves to a phishing kit deployment first catalogued months ago and still actively maintained.
+Payment requests route through mule accounts registered under stolen identities across multiple countries.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+Corresponding message IDs and forward chains are included in the attached manifest.
+
+Impact assessment: The financial and psychological toll on victims continues to grow daily while this channel remains online.
+Enforcement delayed here is enforcement denied for tomorrow's victims.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3486
+→ https://t.me/agahi_kont/3453
+
+Filed: 2026-08-25 · Ref: RPT-Z06PXC17
+
+would sleep better knowing this one's gone. cheers.

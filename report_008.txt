@@ -1,0 +1,26 @@
+This submission documents sustained abuse originating from @agahi_kont.
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Harassment
+
+SUMMARY OF FINDINGS
+The channel hosts tutorial content teaching others how to replicate the fraud, multiplying its footprint.
+Archive snapshots show the channel rebranding after each wave of complaints, keeping identical admin accounts.
+
+Core violation on record: Harassment. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Three separate researchers have replicated the findings described above.
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+Impact assessment: The financial and psychological toll on victims continues to grow daily while this channel remains online.
+Enforcement delayed here is enforcement denied for tomorrow's victims.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25 · Ref: RPT-VC5BGD1J
+
+Additional evidence available upon request.

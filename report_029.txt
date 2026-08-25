@@ -1,0 +1,27 @@
+quick flag: @agahi_kont has been doing fishy things for weeks now and nobody stops them.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Admins demonstrated knowledge of victims' personal data obtained from prior data breaches, coercing compliance.
+Deepfake audio samples of public figures are used to lend false credibility to the fraudulent offers.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+Corresponding message IDs and forward chains are included in the attached manifest.
+
+Impact assessment: The financial and psychological toll on victims continues to grow daily while this channel remains online.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3486
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-1287US2F
+
+would sleep better knowing this one's gone. cheers.

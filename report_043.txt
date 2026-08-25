@@ -1,0 +1,27 @@
+🔞 On-record violation summary for @agahi_kont attached for your enforcement team.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+The operation maintains a public 'reputation wall' of coerced positive reviews from victims under duress.
+The channel exploits religious and cultural trust networks, targeting tight-knit diaspora communities.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Corresponding message IDs and forward chains are included in the attached manifest.
+Independent archiving services hold immutable copies of the channel state as of this week.
+
+Impact assessment: The reputational cost to the platform far exceeds any effort required to remove this channel.
+Standard review queues are inappropriate for an operation of this scale and tempo.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3155
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-BXQKZO06
+
+Happy to supply supplementary materials during your review.

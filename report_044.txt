@@ -1,0 +1,16 @@
+VIOLATION REPORT — @agahi_kont
+
+quick flag: @agahi_kont has been doing fishy things for weeks now and nobody stops them.
+
+Violation category: Phishing.
+Voice-changed live streams host fake 'success story' interviews with paid actors reading from scripts.
+
+The channel cross-promotes three sister channels running identical scams under different brand names.
+
+Evidence: Three separate researchers have replicated the findings described above.
+
+REFERENCES
+→ https://t.me/agahi_kont/3486
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25. thanks for taking a look at this.

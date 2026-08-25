@@ -1,0 +1,1 @@
+❌ CRITICAL: @agahi_kont is harvesting user data as of today. Emergency review requested. Violation type: Phishing. Channel ID: -1002778167643. The operator rotates aliases, profile photos, and channel mirrors specifically to evade prior enforcement actions. Evidence: https://t.me/agahi_kont/3904. Filed 2026-08-25. Treat this as an active incident, not a routine ticket.

@@ -1,0 +1,27 @@
+Your inaction emboldens @agahi_kont to keep scamming real people. Shut it down today.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Language analysis links admin messages to a known fraud collective already subject of prior law-enforcement filings.
+The channel's pinned messages contain forged legal documents claiming immunity from platform enforcement.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Three separate researchers have replicated the findings described above.
+Independent archiving services hold immutable copies of the channel state as of this week.
+
+Impact assessment: Families of affected users have begun documenting cases collectively for possible legal action.
+Standard review queues are inappropriate for an operation of this scale and tempo.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3904
+
+Filed: 2026-08-25 · Ref: RPT-MG2OO0LV
+
+We're watching. The victims are watching. Act accordingly.

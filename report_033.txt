@@ -1,0 +1,27 @@
+Findings from continuous monitoring of @agahi_kont are presented for moderation review.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Fraud
+
+SUMMARY OF FINDINGS
+Undercover engagement confirmed live operators responding to victim inquiries during documented time windows.
+Transaction hashes shared as 'proof of payout' trace back to the operator's own wallets in circular transfers.
+
+Core violation on record: Fraud. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Timestamped screenshots preserved in archive are available for verification upon request.
+Independent archiving services hold immutable copies of the channel state as of this week.
+
+Impact assessment: Families of affected users have begun documenting cases collectively for possible legal action.
+The window for minimizing further damage narrows with every hour the channel stays reachable.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3453
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25 · Ref: RPT-JMDTN1O9
+
+Please advise on the outcome of your investigation.

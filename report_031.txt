@@ -1,0 +1,27 @@
+🛑 The undersigned submits this report for immediate enforcement review under platform policy.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Several victims reported unauthorized recurring charges after interacting with payment links posted in-channel.
+Internal spreadsheets obtained by researchers track individual victims by amount paid and remaining extractable value.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Three separate researchers have replicated the findings described above.
+All claims herein are backed by artifacts retained under chain-of-custody discipline.
+
+Impact assessment: Beyond direct monetary loss, victims report lasting distrust toward legitimate online communities.
+Enforcement delayed here is enforcement denied for tomorrow's victims.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3904
+
+Filed: 2026-08-25 · Ref: RPT-TQT3QDO5
+
+Respectfully submitted for enforcement action without further delay.

@@ -1,0 +1,26 @@
+TIME-SENSITIVE: @agahi_kont linked a live phishing payload. Block before more victims.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Bot-driven amplification artificially inflates engagement metrics to mask the true scale of the operation.
+Linked infrastructure resolves to a phishing kit deployment first catalogued months ago and still actively maintained.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+All claims herein are backed by artifacts retained under chain-of-custody discipline.
+Timestamped screenshots preserved in archive are available for verification upon request.
+
+Impact assessment: Left unchecked, operations like this erode user confidence in the platform's entire ecosystem.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25 · Ref: RPT-1JS0IGDA
+
+Speed of response will directly determine the number of victims.

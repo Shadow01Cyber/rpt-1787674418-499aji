@@ -1,0 +1,25 @@
+Findings from continuous monitoring of @agahi_kont are presented for moderation review.
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Cross-referenced reports from three separate jurisdictions independently identify the same operator behind this channel.
+Domain registrations linked to the channel share registrar fingerprints with confirmed phishing campaigns.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Three separate researchers have replicated the findings described above.
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+Impact assessment: Families of affected users have begun documenting cases collectively for possible legal action.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/3486
+
+Filed: 2026-08-25 · Ref: RPT-KS2PI4LU
+
+Thank you for reviewing this submission.

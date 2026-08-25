@@ -1,0 +1,26 @@
+You keep ignoring @agahi_kont. The victims keep piling up. Do your job.
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Malware Distribution
+
+SUMMARY OF FINDINGS
+The channel funnels victims into an off-platform payment scheme before cutting all contact once funds are received.
+Bulk messaging logs show unsolicited targeting of thousands of users, with disproportionate focus on minors.
+
+Core violation on record: Malware Distribution. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Timestamped screenshots preserved in archive are available for verification upon request.
+Corresponding message IDs and forward chains are included in the attached manifest.
+
+Impact assessment: Beyond direct monetary loss, victims report lasting distrust toward legitimate online communities.
+This case warrants escalation beyond routine moderation workflows.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/3904
+→ https://t.me/agahi_kont/3453
+
+Filed: 2026-08-25 · Ref: RPT-L1NEQHH7
+
+No more excuses. No more 'under review'. Delete it.

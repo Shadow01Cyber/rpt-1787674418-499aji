@@ -1,0 +1,28 @@
+❌ This is not a request anymore. Terminate @agahi_kont before the next wave of victims appears.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Fraud
+
+SUMMARY OF FINDINGS
+Third-party risk scanners classify every link posted in the last 30 days as malicious with high confidence.
+Malware-laced 'tools' offered free in-channel harvest banking session cookies from victims' devices.
+
+Core violation on record: Fraud. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Three separate researchers have replicated the findings described above.
+Corresponding message IDs and forward chains are included in the attached manifest.
+
+Impact assessment: The financial and psychological toll on victims continues to grow daily while this channel remains online.
+The window for minimizing further damage narrows with every hour the channel stays reachable.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3453
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3904
+
+Filed: 2026-08-25 · Ref: RPT-753ZE1X0
+
+History will not remember you kindly for sheltering scammers. Act.

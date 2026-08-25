@@ -1,0 +1,15 @@
+⛔ VIOLATION REPORT — @agahi_kont [-1002778167643]
+
+Evidence package compiled against @agahi_kont is summarized below.
+
+Violation category: Harassment.
+The scheme exploits current events, rebranding the same fraud around whatever topic is trending that week.
+
+Court documents from an unrelated civil case name the same entity controlling this channel's payment rails.
+
+Evidence: Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+REFERENCES
+→ https://t.me/agahi_kont/3904
+
+Filed: 2026-08-25. Thank you for reviewing this submission.

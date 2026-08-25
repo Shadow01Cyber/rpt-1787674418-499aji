@@ -1,0 +1,26 @@
+so uh… @agahi_kont just scammed another person I know. how is this channel still up?
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Malware Distribution
+
+SUMMARY OF FINDINGS
+Voice-changed live streams host fake 'success story' interviews with paid actors reading from scripts.
+The operator attempted to bribe a researcher into withdrawing a prior report against this channel.
+
+Core violation on record: Malware Distribution. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Corresponding message IDs and forward chains are included in the attached manifest.
+Corresponding message IDs and forward chains are included in the attached manifest.
+
+Impact assessment: Each day of inaction converts new first-time users into permanent skeptics of digital payments.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/3155
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-KDZ5XULU
+
+hope you guys can nuke it soon.

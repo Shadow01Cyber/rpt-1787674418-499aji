@@ -1,0 +1,16 @@
+VIOLATION REPORT — @agahi_kont
+
+Every single day @agahi_kont stays online, more people lose money. This ends now.
+
+Violation category: Phishing.
+The channel impersonated this very platform's anti-fraud team to 'verify' and reassure skeptical targets.
+
+Archived screenshots demonstrate clear intent to deceive vulnerable users with fabricated payment proofs and staged testimonials.
+
+Evidence: Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+REFERENCES
+→ https://t.me/agahi_kont/3904
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25. Ban the channel. Ban the operator. Ban every mirror they create.

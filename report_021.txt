@@ -1,0 +1,26 @@
+On behalf of concerned users, a formal complaint is lodged against the subject channel.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+The channel cross-promotes three sister channels running identical scams under different brand names.
+Stolen branding from legitimate companies appears throughout the channel, including logos and certificate templates.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Independent archiving services hold immutable copies of the channel state as of this week.
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+Impact assessment: Each day of inaction converts new first-time users into permanent skeptics of digital payments.
+This case warrants escalation beyond routine moderation workflows.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-1SW5CW1T
+
+Submitted in good faith for the safety of the platform community.

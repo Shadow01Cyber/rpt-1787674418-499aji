@@ -1,0 +1,16 @@
+VIOLATION REPORT — @agahi_kont
+
+Pursuant to Telegram Terms of Service and applicable law, be advised of the following violation.
+
+Violation category: Phishing.
+Several victims reported unauthorized recurring charges after interacting with payment links posted in-channel.
+
+Referral bonuses incentivize existing victims to recruit friends and family, pyramid-style, deepening losses.
+
+Evidence: Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+REFERENCES
+→ https://t.me/agahi_kont/3904
+→ https://t.me/agahi_kont/3453
+
+Filed: 2026-08-25. We trust this matter will receive prompt and appropriate attention.

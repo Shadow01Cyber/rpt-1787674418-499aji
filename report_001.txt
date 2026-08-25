@@ -1,0 +1,27 @@
+🔥 This communication constitutes a formal notice of policy breach observed on the platform.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+The operator sells 'mentorship' courses teaching the same fraud playbook, seeding copycat channels.
+Posts deleted between archival snapshots show systematic scrubbing of evidence when victims threaten legal action.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Independent archiving services hold immutable copies of the channel state as of this week.
+Corresponding message IDs and forward chains are included in the attached manifest.
+
+Impact assessment: Each day of inaction converts new first-time users into permanent skeptics of digital payments.
+The window for minimizing further damage narrows with every hour the channel stays reachable.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3904
+
+Filed: 2026-08-25 · Ref: RPT-YAXB0EPN
+
+Awaiting confirmation of remedial measures taken against the subject.

@@ -1,0 +1,26 @@
+Notice is hereby given regarding repeated misconduct documented against the subject channel.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Seasoned researchers monitoring the channel estimate hundreds of active victims in just the past month.
+Payment requests route through mule accounts registered under stolen identities across multiple countries.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Timestamped screenshots preserved in archive are available for verification upon request.
+Three separate researchers have replicated the findings described above.
+
+Impact assessment: Families of affected users have begun documenting cases collectively for possible legal action.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25 · Ref: RPT-GHE8SJWY
+
+Your expedited review of this matter would be greatly appreciated.

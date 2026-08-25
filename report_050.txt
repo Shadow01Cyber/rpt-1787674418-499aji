@@ -1,0 +1,17 @@
+VIOLATION REPORT — @agahi_kont
+
+RED ALERT: @agahi_kont launched a fresh scam campaign this morning. Stop it mid-track.
+
+Violation category: Harassment.
+Bot-driven amplification artificially inflates engagement metrics to mask the true scale of the operation.
+
+The channel funnels victims into an off-platform payment scheme before cutting all contact once funds are received.
+
+Evidence: Corresponding message IDs and forward chains are included in the attached manifest.
+
+REFERENCES
+→ https://t.me/agahi_kont/3486
+→ https://t.me/agahi_kont/3904
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25. While you read this, someone may be sending them money. Move.

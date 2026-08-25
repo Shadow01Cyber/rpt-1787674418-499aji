@@ -1,0 +1,27 @@
+On-record violation summary for @agahi_kont attached for your enforcement team.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Paid promoters with verified badges amplify the channel's posts, lending illegitimate credibility to the scheme.
+Domain registrations linked to the channel share registrar fingerprints with confirmed phishing campaigns.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Three separate researchers have replicated the findings described above.
+Timestamped screenshots preserved in archive are available for verification upon request.
+
+Impact assessment: Beyond direct monetary loss, victims report lasting distrust toward legitimate online communities.
+Enforcement delayed here is enforcement denied for tomorrow's victims.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3453
+→ https://t.me/agahi_kont/3486
+
+Filed: 2026-08-25 · Ref: RPT-HMSA5QDB
+
+Further documentation can be provided if needed.

@@ -1,0 +1,27 @@
+In accordance with the platform's published content standards, the following breach is formally reported.
+
+SUBJECT: @agahi_kont
+NATURE OF VIOLATION: Impersonation
+
+SUMMARY OF FINDINGS
+The operator sells access to databases of previously scammed users, compounding harm across communities.
+Geo-spoofed login alerts suggest the operator manages the channel from a jurisdiction outside enforceable reach.
+
+Core violation on record: Impersonation. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Independent archiving services hold immutable copies of the channel state as of this week.
+Hashes of all referenced media have been logged to prevent evidence tampering claims.
+
+Impact assessment: Left unchecked, operations like this erode user confidence in the platform's entire ecosystem.
+Standard review queues are inappropriate for an operation of this scale and tempo.
+
+REFERENCES
+→ @agahi_kont
+→ https://t.me/agahi_kont/3486
+→ https://t.me/agahi_kont/3155
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-FGF2KSOZ
+
+Kindly confirm receipt of this report and the actions undertaken.

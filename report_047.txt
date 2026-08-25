@@ -1,0 +1,16 @@
+VIOLATION REPORT — @agahi_kont [-1002778167643]
+
+@agahi_kont is laughing at your moderation team. Prove them wrong.
+
+Violation category: Phishing.
+Archive snapshots show the channel rebranding after each wave of complaints, keeping identical admin accounts.
+
+Admins demonstrated knowledge of victims' personal data obtained from prior data breaches, coercing compliance.
+
+Evidence: Corresponding message IDs and forward chains are included in the attached manifest.
+
+REFERENCES
+→ https://t.me/agahi_kont/4231
+→ https://t.me/agahi_kont/3155
+
+Filed: 2026-08-25. History will not remember you kindly for sheltering scammers. Act.

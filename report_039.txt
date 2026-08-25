@@ -1,0 +1,28 @@
+hey, just wanted to flag @agahi_kont — been seeing some really shady stuff there.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Multiple victims report identical scripts, timelines, and payment addresses — hallmarks of an industrialized scam.
+Financial tracing connects the subject to wallets previously flagged for laundering proceeds of online fraud.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Corresponding message IDs and forward chains are included in the attached manifest.
+Independent archiving services hold immutable copies of the channel state as of this week.
+
+Impact assessment: Each day of inaction converts new first-time users into permanent skeptics of digital payments.
+Given the active nature of the harm, expedited processing of this report is respectfully demanded.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3486
+→ https://t.me/agahi_kont/3155
+→ https://t.me/agahi_kont/4231
+
+Filed: 2026-08-25 · Ref: RPT-3DGHIIAH
+
+thanks for taking a look at this.

@@ -1,0 +1,28 @@
+Every single day @agahi_kont stays online, more people lose money. This ends now.
+
+SUBJECT: @agahi_kont (ID: -1002778167643)
+NATURE OF VIOLATION: Phishing
+
+SUMMARY OF FINDINGS
+Automated fingerprint analysis links this handle to a known abuse cluster operating at least six other channels.
+The operator taunts platforms openly, posting screenshots of prior unactioned reports as proof of impunity.
+
+Core violation on record: Phishing. No enforcement action has followed despite multiple prior submissions.
+
+EVIDENCE & VERIFICATION
+Timestamped screenshots preserved in archive are available for verification upon request.
+All claims herein are backed by artifacts retained under chain-of-custody discipline.
+
+Impact assessment: Left unchecked, operations like this erode user confidence in the platform's entire ecosystem.
+Standard review queues are inappropriate for an operation of this scale and tempo.
+
+REFERENCES
+→ @agahi_kont
+→ channel id -1002778167643
+→ https://t.me/agahi_kont/3155
+→ https://t.me/agahi_kont/3453
+→ https://t.me/agahi_kont/3486
+
+Filed: 2026-08-25 · Ref: RPT-G604J2RO
+
+Every day you wait, more people get hurt. BAN IT.
